@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Lab1",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/lab1_information.py",
+            "args": ["starwars4.txt", "грібництво.txt", "єжилі_ішби.txt"],
+            "console": "integratedTerminal"
+        }
+    ]
+}
